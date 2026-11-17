@@ -214,5 +214,9 @@ Users can interact with the dashboard, select forecast dates, adjust business co
 
 **Dashboard Screenshots**
 
-Screenshots of the deployed application will be added below to demonstrate its interface and forecasting functionality.
+![Application Screenshot 1](screenshots/image1.png)
+
+![Application Screenshot 2](screenshots/image2.png)
+
+![Application Screenshot 3](screenshots/image3.png)
 
