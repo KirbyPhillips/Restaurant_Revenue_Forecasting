@@ -1,32 +1,45 @@
-# Döner Restaurant Revenue Forecasting
 
-A portfolio prototype using synthetic data for a fictional Dutch döner takeaway.
+# Restaurant Revenue Forecasting
 
-## Current stage
-Stage 1: synthetic dataset created. No real restaurant data is included.
+## 1. Project Overview
 
-## Dataset
-- Daily records from 2024-01-08 to 2026-10-31 after lag-feature preparation
-- Target: `daily_revenue`
-- Supporting fields: `orders`, `average_order_value`
-- Inputs: weekday, month, weekend, public holiday, weather, promotions, opening hours
-- Historical features: previous day's revenue, previous week's same-day revenue, trailing 7-day average
+## 2. Business Problem
 
-All values are fictional. The holiday calendar is simplified for demonstration and must be checked before real deployment.
+## 3. Dataset Description
 
-## Run
-```bash
-pip install -r requirements.txt
-python generate_data.py
-```
+## 4. Exploratory Data Analysis
 
-A model trained on synthetic data will not produce reliable forecasts for a real restaurant. Real deployment requires historical POS data, validation, time-based evaluation, and retraining.
+## 5. Feature Engineering
 
-## Limitations
+## 6. Machine Learning Methodology
 
-- Training data is synthetic and does not represent actual restaurant sales.
-- Promotional and weather relationships are artificially generated.
-- Model performance has not been validated against real restaurant sales.
-- The forecast currently covers one day ahead.
-- The model requires recent historical sales to calculate lag features.
-- Revenue forecasting does not directly predict individual product or ingredient demand.
+## 7. Model Evaluation Results
+
+## 8. Application Screenshots
+
+## 9. Installation Instructions
+
+## 10. Limitations
+
+
+## 1. Project Overview
+
+The Restaurant Revenue Forecasting project is an end-to-end machine learning prototype developed to predict daily revenue for a fictional Dutch döner takeaway restaurant.
+
+The project demonstrates the complete data science workflow, from synthetic data generation and exploratory data analysis to feature engineering, model development, evaluation, and deployment of an interactive application.
+
+A Linear Regression model was selected following a comparison of multiple predictive approaches. The trained model was integrated into a Streamlit application, allowing users to enter business conditions and generate daily revenue forecasts.
+
+**Key project components:**
+- Synthetic restaurant sales data generation.
+- Exploratory data analysis and visualisation.
+- Feature engineering using historical revenue patterns.
+- Chronological training and test data separation.
+- Machine learning model development and comparison.
+- Model evaluation and feature importance analysis.
+- Interactive revenue forecasting application built with Streamlit.
+- Deployment using Streamlit Community Cloud.
+
+**Live application:** [Restaurant Revenue Forecasting](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
+
+This project is a functional portfolio prototype. Its predictions are based on synthetic data and have not been validated against actual restaurant sales records.
