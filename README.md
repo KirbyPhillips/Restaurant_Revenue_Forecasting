@@ -214,9 +214,9 @@ Users can interact with the dashboard, select forecast dates, adjust business co
 
 **Dashboard Screenshots**
 
-![Alt text](screenshots/image%1.png)
+![Alt text](screenshots/image1.png)
 
-![Alt text](screenshots/image%2.png)
+![Alt text](screenshots/image2.png)
 
-![Alt text](screenshots/image%3.png)
+![Alt text](screenshots/image3.png)
 
