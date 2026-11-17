@@ -220,3 +220,68 @@ Users can interact with the dashboard, select forecast dates, adjust business co
 
 ![Alt text](screenshots/image3.png)
 
+
+## 9. Installation Instructions
+
+Follow the steps below to set up and run the Restaurant Revenue Forecasting application locally.
+
+**Prerequisites**
+
+- Python 3.12 or later.
+- Git.
+- Visual Studio Code (recommended).
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/KirbyPhillips/doner_revenue_forecasting_project.git
+cd doner_revenue_forecasting_project
+```
+
+**2. Create a virtual environment**
+
+```bash
+python -m venv venv
+```
+
+**3. Activate the virtual environment**
+
+Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+**4. Install the required dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**5. Generate the dataset**
+
+```bash
+python generate_data.py
+```
+
+**6. Launch the Streamlit application**
+
+```bash
+python -m streamlit run app/app.py
+```
+
+The application will open in your web browser, where you can interact with the revenue forecasting dashboard.
+
+
+## 10. Limitations
+
+The current prototype has several limitations that should be considered when interpreting its predictions and evaluating its suitability for operational use.
+
+- **Data representativeness:** The model has not been trained or validated using actual restaurant sales records.
+- **Forecast horizon:** The current forecasting approach focuses on one-day-ahead revenue prediction using recent historical sales data.
+- **Feature dependencies:** Forecast generation requires historical revenue information to calculate lag-based features.
+- **External factors:** The model does not incorporate all factors that may influence restaurant revenue, such as local events, competitor activity or changes in customer behaviour.
+- **Operational integration:** The application does not currently connect to live Point of Sale (POS) systems or automatically retrieve updated sales data.
+- **Model maintenance:** The model would require periodic evaluation, retraining and validation as new business data becomes available.
+
+Further development using actual restaurant data, operational integrations and ongoing model validation would be required before the forecasting solution could be used to support real business decisions.
