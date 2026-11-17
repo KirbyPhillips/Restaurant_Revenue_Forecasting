@@ -43,3 +43,29 @@ A Linear Regression model was selected following a comparison of multiple predic
 **Live application:** [Restaurant Revenue Forecasting](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
 
 This project is a functional portfolio prototype. Its predictions are based on synthetic data and have not been validated against actual restaurant sales records.
+
+
+## 2. Business Problem
+
+Restaurant owners need to make operational and commercial decisions based on expected customer demand and revenue.
+
+For a takeaway restaurant, daily revenue can vary depending on several factors, including:
+
+- Day of the week and seasonal patterns.
+- Public holidays.
+- Weather conditions.
+- Promotional activities.
+- Delivery promotions.
+- Opening hours.
+- Recent sales performance.
+
+Without a structured forecasting approach, restaurant owners may find it difficult to estimate expected daily revenue when planning staffing, opening hours, promotional activities, and other business operations.
+
+**Project objective**
+
+The objective of this project is to develop a machine learning prototype that predicts daily restaurant revenue using historical sales patterns and planned business conditions.
+
+The prototype demonstrates how data science can support more informed business planning by providing an estimated revenue figure for a selected forecast date.
+
+The solution is designed as a decision-support tool. It does not replace business judgement or guarantee future revenue.
+
