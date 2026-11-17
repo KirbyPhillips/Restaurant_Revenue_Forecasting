@@ -214,9 +214,9 @@ Users can interact with the dashboard, select forecast dates, adjust business co
 
 **Dashboard Screenshots**
 
-![](https://raw.githubusercontent.com/KirbyPhillips/doner_revenue_forecasting_project/main/screenshots/image1.png)
+![](screenshots/image1.png)
 
-![](https://raw.githubusercontent.com/KirbyPhillips/doner_revenue_forecasting_project/main/screenshots/image2.png)
+![](screenshots/image2.png)
 
-![](https://raw.githubusercontent.com/KirbyPhillips/doner_revenue_forecasting_project/main/screenshots/image3.png)
+![](screenshots/image3.png)
 
