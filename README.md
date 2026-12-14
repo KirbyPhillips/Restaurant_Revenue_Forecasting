@@ -103,6 +103,7 @@ The prototype currently supports one-day-ahead forecasting and does not integrat
 The detailed technical walkthrough is maintained separately, covering the complete development process, exploratory analysis, feature engineering, model evaluation and implementation.
 -->
 
+---
 ### Author
 
 **Kirby Phillips** | Maching Learning Data Scientist
