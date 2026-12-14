@@ -103,13 +103,12 @@ The prototype currently supports one-day-ahead forecasting and does not integrat
 The detailed technical walkthrough is maintained separately, covering the complete development process, exploratory analysis, feature engineering, model evaluation and implementation.
 -->
 
-## About me
+### Author
 
-I'm a freelance Machine Learning Data Scientist specialising in predictive modelling and customer analytics.
+**Kirby Phillips** | Maching Learning Data Scientist
+**Find Me Online** | [LinkedIn](https://www.linkedin.com/in/kirbykphillips/) | [GitHub](https://github.com/KirbyPhillips) 
 
-[LinkedIn](https://www.linkedin.com/in/kirbyphillips) | [GitHub](https://github.com/KirbyPhillips) | [Live Application](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
-
-
+<!--
 ---
 ### Model Performance
 
@@ -121,11 +120,4 @@ I'm a freelance Machine Learning Data Scientist specialising in predictive model
 | 80/20 | Chronological training and test split |
 
 ---
-
-
----
-
-
-
----
-
+-->
