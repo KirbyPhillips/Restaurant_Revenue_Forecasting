@@ -1,170 +1,65 @@
-!<--
+
 # Restaurant Revenue Forecasting
 
-## 1. Project Overview
+An end-to-end machine learning prototype that forecasts daily restaurant revenue using historical sales patterns and business conditions. Linear Regression achieved an MAE of €158.03 and an R² of 0.69 on a synthetic test dataset.
 
-## 2. Business Problem
+## At a glance
 
-## 3. Dataset Description
+| Value | What it is |
+|---|---|
+| €158.03 | Mean Absolute Error (MAE) |
+| 10.62% | Mean Absolute Percentage Error (MAPE) |
+| 0.69 | R² score |
+| 80/20 | Chronological training and test split |
 
-## 4. Exploratory Data Analysis
+## The situation
 
-## 5. Feature Engineering
+Restaurant owners need to anticipate daily revenue when planning staffing, purchasing and opening hours.
 
-## 6. Machine Learning Methodology
+Revenue can fluctuate with weekday patterns, seasonality, weather, public holidays and promotional activity. Without a forecasting approach, estimating expected daily sales can be difficult.
 
-## 7. Model Evaluation Results
+The objective was to develop a machine learning prototype that uses historical revenue and planned business conditions to estimate daily restaurant revenue.
 
-## 8. Application Screenshots
+## What I built
 
-## 9. Installation Instructions
+I developed an end-to-end forecasting pipeline using Python and scikit-learn, with an interactive Streamlit application for generating revenue predictions.
 
-## 10. Limitations
+| Step | What happens |
+|---|---|
+| Data generation | Creates synthetic daily restaurant sales data. |
+| Exploration | Analyses revenue patterns and relationships between business variables. |
+| Feature engineering | Creates historical revenue features using lag and rolling calculations. |
+| Model development | Trains and compares Baseline, Linear Regression and Random Forest models. |
+| Evaluation | Compares predictive performance using MAE, RMSE and R². |
+| Deployment | Integrates the selected model into an interactive Streamlit application. |
 
+The application allows users to select a forecast date, adjust business conditions and generate a daily revenue estimate alongside historical revenue context.
 
-## 1. Project Overview
+**Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Joblib and Streamlit.
 
-The Restaurant Revenue Forecasting project is an end-to-end machine learning prototype developed to predict daily revenue for a fictional Dutch döner takeaway restaurant.
+**Tools:** VS Code, Git, GitHub and Streamlit Community Cloud.
 
-The project demonstrates the complete data science workflow, from synthetic data generation and exploratory data analysis to feature engineering, model development, evaluation, and deployment of an interactive application.
+## The hard parts
 
-A Linear Regression model was selected following a comparison of multiple predictive approaches. The trained model was integrated into a Streamlit application, allowing users to enter business conditions and generate daily revenue forecasts.
+### Historical features without data leakage
 
-**Key project components:**
-- Synthetic restaurant sales data generation.
-- Exploratory data analysis and visualisation.
-- Feature engineering using historical revenue patterns.
-- Chronological training and test data separation.
-- Machine learning model development and comparison.
-- Model evaluation and feature importance analysis.
-- Interactive revenue forecasting application built with Streamlit.
-- Deployment using Streamlit Community Cloud.
+Revenue lag features and rolling averages were created using previous observations only. This ensured future revenue information was not introduced into the model inputs.
 
-**Live application:** [Restaurant Revenue Forecasting](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
+### Preserving the time sequence
 
-This project is a functional portfolio prototype. Its predictions are based on synthetic data and have not been validated against actual restaurant sales records.
+An 80/20 chronological split was used instead of random sampling. The model was trained on earlier observations and evaluated on later dates.
 
+### Selecting the right model
 
-## 2. Business Problem
+Baseline, Linear Regression and Random Forest were evaluated against the same test dataset. Linear Regression achieved the strongest results across the three evaluation metrics.
 
-Restaurant owners need to make operational and commercial decisions based on expected customer demand and revenue.
+### Forecasting with historical dependencies
 
-For a takeaway restaurant, daily revenue can vary depending on several factors, including:
+The application uses previous revenue observations to generate one-day-ahead forecasts. This makes historical data an essential part of the forecasting process.
 
-- Day of the week and seasonal patterns.
-- Public holidays.
-- Weather conditions.
-- Promotional activities.
-- Delivery promotions.
-- Opening hours.
-- Recent sales performance.
+## Results
 
-Without a structured forecasting approach, restaurant owners may find it difficult to estimate expected daily revenue when planning staffing, opening hours, promotional activities, and other business operations.
-
-**Project objective**
-
-The objective of this project is to develop a machine learning prototype that predicts daily restaurant revenue using historical sales patterns and planned business conditions.
-
-The prototype demonstrates how data science can support more informed business planning by providing an estimated revenue figure for a selected forecast date.
-
-The solution is designed as a decision-support tool. It does not replace business judgement or guarantee future revenue.
-
-
-
-## 3. Dataset Description
-
-The project uses a synthetically generated dataset representing daily sales activity for the existing Turkish-owned döner takeaway restaurant.
-
-The dataset covers the period from 8 January 2024 to 31 October 2026. Each record represents one trading day and contains sales, calendar, weather, promotional and operational variables.
-
-**Target Variable**
-- `daily_revenue`: Total daily revenue generated by the restaurant, measured in euros (€).
-
-**Sales Variables**
-- `orders`: Number of customer orders.
-- `average_order_value`: Average revenue per customer order.
-
-**Calendar and Business Variables**
-- `weekday`: Day of the week.
-- `month`: Calendar month.
-- `weekend`: Indicates whether the day falls on a weekend.
-- `public_holiday`: Indicates whether the day is a public holiday.
-- `weather`: Recorded weather condition.
-- `promotion`: Indicates whether a promotion is active.
-- `delivery_promotion`: Indicates whether a delivery promotion is active.
-- `opening_hours`: Number of hours the restaurant is open.
-
-**Historical Revenue Features**
-- `previous_day_revenue`: Revenue recorded on the previous day.
-- `previous_week_same_day_revenue`: Revenue recorded on the same weekday in the previous week.
-- `previous_7_day_avg_revenue`: Average revenue over the preceding seven days.
-
-
-## 4. Exploratory Data Analysis
-
-Exploratory Data Analysis (EDA) was conducted to understand the dataset, investigate revenue patterns and identify relationships between daily revenue and relevant business conditions.
-
-The analysis included:
-
-- **Revenue distribution:** Examining the distribution and variation of daily revenue.
-- **Revenue trends over time:** Analysing daily revenue patterns across the dataset.
-- **Day-of-week analysis:** Comparing revenue performance across different weekdays.
-- **Monthly analysis:** Investigating monthly revenue patterns and potential seasonality.
-- **Weather analysis:** Exploring revenue differences across weather conditions.
-- **Promotional analysis:** Examining revenue patterns on promotional and non-promotional days.
-- **Business conditions:** Investigating the relationship between opening hours, public holidays and daily revenue.
-- **Correlation analysis:** Exploring relationships between numerical variables.
-
-Visualisations were used throughout the analysis to identify patterns, investigate potential relationships and inform the subsequent feature engineering and model development stages.
-
-
-## 5. Feature Engineering
-
-Feature engineering was performed to transform the original dataset into a suitable format for machine learning and capture historical revenue patterns.
-
-The following historical features were created:
-
-- **Previous Day Revenue:** Uses the previous day's revenue to capture recent sales performance.
-- **Previous Week Same Day Revenue:** Uses revenue from the same weekday in the preceding week to capture recurring weekly patterns.
-- **Previous 7-Day Average Revenue:** Calculates the rolling average revenue over the previous seven days to represent recent sales trends.
-
-The historical features were calculated using time-based shifting and rolling operations to ensure that only past revenue information was used.
-
-Categorical weather conditions were also transformed into numerical indicator variables to make them suitable for model training.
-
-The resulting feature set combines historical revenue patterns with calendar, weather and business conditions to support daily revenue prediction.
-
-
-## 6. Machine Learning Methodology
-
-A supervised machine learning approach was used to predict daily restaurant revenue. The task was formulated as a regression problem, with daily revenue as the target variable.
-
-**Data Preparation**
-
-The dataset was divided into training and testing sets using an 80/20 chronological split. This ensured that the model was trained on earlier observations and evaluated on later observations, preserving the time-based order of the data.
-
-**Models Developed**
-
-Three predictive approaches were developed and compared:
-
-- **Baseline Model:** Established a reference performance level against which the machine learning models could be evaluated.
-- **Linear Regression:** Used to model the relationship between the input features and daily revenue.
-- **Random Forest Regressor:** Used to capture potentially more complex, non-linear relationships between the input features and revenue.
-
-**Model Selection**
-
-The models were evaluated using the same test dataset. Linear Regression was selected as the final model because it achieved the strongest overall evaluation results among the three approaches.
-
-**Model Implementation**
-
-The selected model was trained, evaluated and saved using Python and scikit-learn. The trained model was subsequently integrated into an interactive Streamlit application for revenue forecasting.
-
-
-## 7. Model Evaluation Results
-
-The three models were evaluated using the test dataset to compare their predictive performance.
-
-**Model Performance Comparison**
+All three approaches were evaluated using the same synthetic test dataset.
 
 | Model | MAE (€) | RMSE (€) | R² |
 |---|---:|---:|---:|
@@ -172,117 +67,29 @@ The three models were evaluated using the test dataset to compare their predicti
 | Linear Regression | **158.03** | **200.09** | **0.69** |
 | Random Forest | 165.80 | 215.21 | 0.64 |
 
-**Selected Model: Linear Regression**
+**Selected model: Linear Regression**
 
-Linear Regression achieved the strongest overall performance across all three evaluation metrics and was selected as the final model.
+The selected model achieved:
+- **MAE:** €158.03
+- **RMSE:** €200.09
+- **MAPE:** 10.62%
+- **R²:** 0.69
+- **Forecast bias:** -€74.56
 
-**Additional Evaluation Metrics**
+The forecasting application provides estimated daily revenue to support staffing, purchasing and operational planning.
 
-The selected Linear Regression model achieved:
+## A note on limitations
 
-- **Mean Absolute Percentage Error (MAPE):** 10.62%
-- **Forecast Bias:** -€74.56
+The dataset is synthetically generated and does not contain actual restaurant sales records. Evaluation results therefore demonstrate performance on the synthetic test data, not validated real-world forecasting accuracy.
 
-**Evaluation Metrics Explained**
+The prototype currently supports one-day-ahead forecasting and does not integrate with live Point of Sale systems.
 
-- **Mean Absolute Error (MAE):** Measures the average absolute difference between predicted and actual revenue.
-- **Root Mean Squared Error (RMSE):** Measures prediction error while placing greater weight on larger errors.
-- **R² Score:** Indicates how much of the variation in the target variable is explained by the model.
-- **Mean Absolute Percentage Error (MAPE):** Expresses average absolute prediction error as a percentage.
-- **Forecast Bias:** Measures the average signed difference between predicted and actual revenue. The negative value indicates an overall tendency to underestimate revenue.
+## The full case study
 
-The evaluation results supported the selection of Linear Regression as the final model for the forecasting application.
+The detailed technical walkthrough is maintained separately, covering the complete development process, exploratory analysis, feature engineering, model evaluation and implementation.
 
+## About me
 
-## 8. Application Screenshots
+I'm a freelance Machine Learning Data Scientist specialising in predictive modelling and customer analytics.
 
-The revenue forecasting application was developed using Streamlit and deployed through Streamlit Community Cloud.
-
-Users can interact with the dashboard, select forecast dates, adjust business conditions and generate daily revenue predictions.
-
-**Live Application**
-
-[Open the Restaurant Revenue Forecasting Application](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
-
-**Application Features**
-
-- Interactive forecast date selection.
-- Business condition inputs, including weather, promotions, public holidays and opening hours.
-- Daily revenue prediction using the trained Linear Regression model.
-- Historical revenue context and visualisation.
-- Interactive user experience through a web-based dashboard.
-
-**Dashboard Screenshots**
-
-![Alt text](screenshots/image1.png)
-
-![Alt text](screenshots/image2.png)
-
-![Alt text](screenshots/image3.png)
-
-
-## 9. Installation Instructions
-
-Follow the steps below to set up and run the Restaurant Revenue Forecasting application locally.
-
-**Prerequisites**
-
-- Python 3.12 or later.
-- Git.
-- Visual Studio Code (recommended).
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/KirbyPhillips/doner_revenue_forecasting_project.git
-cd doner_revenue_forecasting_project
-```
-
-**2. Create a virtual environment**
-
-```bash
-python -m venv venv
-```
-
-**3. Activate the virtual environment**
-
-Windows PowerShell:
-
-```powershell
-.\venv\Scripts\Activate.ps1
-```
-
-**4. Install the required dependencies**
-
-```bash
-pip install -r requirements.txt
-```
-
-**5. Generate the dataset**
-
-```bash
-python generate_data.py
-```
-
-**6. Launch the Streamlit application**
-
-```bash
-python -m streamlit run app/app.py
-```
-
-The application will open in your web browser, where you can interact with the revenue forecasting dashboard.
-
-
-## 10. Limitations
-
-The current prototype has several limitations that should be considered when interpreting its predictions and evaluating its suitability for operational use.
-
-- **Data representativeness:** The model has not been trained or validated using actual restaurant sales records.
-- **Forecast horizon:** The current forecasting approach focuses on one-day-ahead revenue prediction using recent historical sales data.
-- **Feature dependencies:** Forecast generation requires historical revenue information to calculate lag-based features.
-- **External factors:** The model does not incorporate all factors that may influence restaurant revenue, such as local events, competitor activity or changes in customer behaviour.
-- **Operational integration:** The application does not currently connect to live Point of Sale (POS) systems or automatically retrieve updated sales data.
-- **Model maintenance:** The model would require periodic evaluation, retraining and validation as new business data becomes available.
-
-Further development using actual restaurant data, operational integrations and ongoing model validation would be required before the forecasting solution could be used to support real business decisions.
--->!
+[LinkedIn](https://www.linkedin.com/in/kirbyphillips) | [GitHub](https://github.com/KirbyPhillips) | [Live Application](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/)
