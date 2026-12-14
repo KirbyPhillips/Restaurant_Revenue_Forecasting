@@ -45,21 +45,21 @@ The application allows users to select a forecast date, adjust business conditio
 **Tools:** VS Code, Git, GitHub and Streamlit Community Cloud.
 
 ---
-## The hard parts
+### Technical Challenges
 
-### Historical features without data leakage
+#### Historical features without data leakage
 
 Revenue lag features and rolling averages were created using previous observations only. This ensured future revenue information was not introduced into the model inputs.
 
-### Preserving the time sequence
+#### Preserving the time sequence
 
 An 80/20 chronological split was used instead of random sampling. The model was trained on earlier observations and evaluated on later dates.
 
-### Selecting the right model
+#### Selecting the right model
 
 Baseline, Linear Regression and Random Forest were evaluated against the same test dataset. Linear Regression achieved the strongest results across the three evaluation metrics.
 
-### Forecasting with historical dependencies
+#### Forecasting with historical dependencies
 
 The application uses previous revenue observations to generate one-day-ahead forecasts. This makes historical data an essential part of the forecasting process.
 
