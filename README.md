@@ -83,6 +83,8 @@ Three models were evaluated using the same synthetic test dataset. Linear Regres
 
 **Forecast reliability:** The model's average absolute prediction error was €158.03. It also showed an average underestimation of €74.56 across the test dataset.
 
+**What this means for the business:** The forecasts provide a useful starting point for daily staffing and purchasing decisions, while highlighting the need to allow for prediction errors. The model also tended to underestimate revenue, meaning owners should be cautious about planning around the forecast as an exact figure.
+
 ---
 ### Scope & Limitations
 
