@@ -1,5 +1,5 @@
 
-## Restaurant Revenue Forecasting
+### Restaurant Revenue Forecasting
 
 *Know tomorrow's revenue before the doors open.*
 
