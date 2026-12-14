@@ -15,7 +15,7 @@ An end-to-end machine learning prototype that forecasts daily restaurant revenue
 | 0.69 | R² score |
 | 80/20 | Chronological training and test split |
 
-## The situation
+### Business problem
 
 Restaurant owners need to anticipate daily revenue when planning staffing, purchasing and opening hours.
 
