@@ -66,7 +66,7 @@ The application uses previous revenue observations to generate one-day-ahead for
 ---
 ### Model Performance & Business Impact
 
-All three approaches were evaluated using the same synthetic test dataset.
+Three models were evaluated using the same synthetic test dataset. Linear Regression delivered the strongest overall performance.
 
 | Model | MAE (€) | RMSE (€) | R² |
 |---|---:|---:|---:|
@@ -74,16 +74,14 @@ All three approaches were evaluated using the same synthetic test dataset.
 | Linear Regression | **158.03** | **200.09** | **0.69** |
 | Random Forest | 165.80 | 215.21 | 0.64 |
 
-**Selected model: Linear Regression**
+**What this means for the business**
 
-The selected model achieved:
-- **MAE:** €158.03
-- **RMSE:** €200.09
-- **MAPE:** 10.62%
-- **R²:** 0.69
-- **Forecast bias:** -€74.56
+- **Revenue planning:** Provides an estimated daily revenue figure to help owners anticipate expected sales.
+- **Staffing:** Helps inform staffing requirements based on forecasted trading performance.
+- **Purchasing:** Provides additional context when planning stock and inventory requirements.
+- **Operational planning:** Allows owners to consider expected revenue alongside promotions, weather and opening hours.
 
-The forecasting application provides estimated daily revenue to support staffing, purchasing and operational planning.
+**Forecast reliability:** The model's average absolute prediction error was €158.03. It also showed an average underestimation of €74.56 across the test dataset.
 
 ---
 ### Scope & Limitations
