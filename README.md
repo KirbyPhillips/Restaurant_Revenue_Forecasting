@@ -93,10 +93,11 @@ The dataset is synthetically generated and does not contain actual restaurant sa
 The prototype currently supports one-day-ahead forecasting and does not integrate with live Point of Sale systems.
 
 ---
+<!--
 ## The full case study
 
 The detailed technical walkthrough is maintained separately, covering the complete development process, exploratory analysis, feature engineering, model evaluation and implementation.
-
+-->
 ---
 ## About me
 
