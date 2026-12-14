@@ -5,6 +5,8 @@
 
 An end-to-end machine learning prototype that forecasts daily restaurant revenue using historical sales patterns and business conditions. Linear Regression achieved an MAE of €158.03 and an R² of 0.69 on a synthetic test dataset.
 
+View the  [Live Application](https://kirbyphillips-doner-revenue-forecasting-project-appapp-novy7m.streamlit.app/).
+
 ---
 ### Model Performance
 
@@ -97,6 +99,13 @@ The dataset is synthetically generated and does not contain actual restaurant sa
 The prototype currently supports one-day-ahead forecasting and does not integrate with live Point of Sale systems.
 
 ---
+### Future Iterations
+
+- **Real sales data integration:** Replace synthetic data with actual restaurant sales records to train and validate the model against real trading performance.
+- **Extended forecasting horizon:** Develop multi-day and weekly forecasts to support forward planning.
+- **Automated data integration:** Connect to live Point of Sale (POS) systems to retrieve sales data and reduce manual input.
+- **Model improvement:** Explore additional features, alternative algorithms and regular retraining to improve forecasting accuracy.
+
 <!--
 ## The full case study
 
