@@ -29,6 +29,9 @@ The objective was to develop a machine learning prototype that uses historical r
 
 I developed an end-to-end forecasting pipeline using Python and scikit-learn, with an interactive Streamlit application for generating revenue predictions.
 
+![Restaurant Revenue Forecasting Pipeline](screenshots/the_forecasting_pipeline.png)
+
+<!--
 | Step | What happens |
 |---|---|
 | Data generation | Creates synthetic daily restaurant sales data. |
@@ -43,6 +46,7 @@ The application allows users to select a forecast date, adjust business conditio
 **Stack:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Joblib and Streamlit.
 
 **Tools:** VS Code, Git, GitHub and Streamlit Community Cloud.
+-->
 
 ---
 ### Technical Challenges
