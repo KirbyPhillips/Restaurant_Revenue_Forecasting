@@ -1,5 +1,6 @@
 
 # Restaurant Revenue Forecasting
+*Know tomorrow's revenue before the doors open.*
 
 An end-to-end machine learning prototype that forecasts daily restaurant revenue using historical sales patterns and business conditions. Linear Regression achieved an MAE of €158.03 and an R² of 0.69 on a synthetic test dataset.
 
