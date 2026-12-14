@@ -86,7 +86,7 @@ The selected model achieved:
 The forecasting application provides estimated daily revenue to support staffing, purchasing and operational planning.
 
 ---
-## A note on limitations
+### Scope & Limitations
 
 The dataset is synthetically generated and does not contain actual restaurant sales records. Evaluation results therefore demonstrate performance on the synthetic test data, not validated real-world forecasting accuracy.
 
