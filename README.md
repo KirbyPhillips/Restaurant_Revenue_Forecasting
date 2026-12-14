@@ -1,4 +1,4 @@
-
+!<--
 # Restaurant Revenue Forecasting
 
 ## 1. Project Overview
@@ -285,3 +285,4 @@ The current prototype has several limitations that should be considered when int
 - **Model maintenance:** The model would require periodic evaluation, retraining and validation as new business data becomes available.
 
 Further development using actual restaurant data, operational integrations and ongoing model validation would be required before the forecasting solution could be used to support real business decisions.
+-->!
