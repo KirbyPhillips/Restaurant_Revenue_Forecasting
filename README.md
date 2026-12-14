@@ -106,6 +106,7 @@ The detailed technical walkthrough is maintained separately, covering the comple
 ### Author
 
 **Kirby Phillips** | Maching Learning Data Scientist
+
 **Find Me Online** | [LinkedIn](https://www.linkedin.com/in/kirbykphillips/) | [GitHub](https://github.com/KirbyPhillips) 
 
 <!--
