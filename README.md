@@ -23,7 +23,7 @@ Revenue can fluctuate with weekday patterns, seasonality, weather, public holida
 
 The objective was to develop a machine learning prototype that uses historical revenue and planned business conditions to estimate daily restaurant revenue.
 
-## What I built
+### The Forecasting Pipeline
 
 I developed an end-to-end forecasting pipeline using Python and scikit-learn, with an interactive Streamlit application for generating revenue predictions.
 
