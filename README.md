@@ -64,7 +64,7 @@ Baseline, Linear Regression and Random Forest were evaluated against the same te
 The application uses previous revenue observations to generate one-day-ahead forecasts. This makes historical data an essential part of the forecasting process.
 
 ---
-## Results
+### Model Performance & Business Impact
 
 All three approaches were evaluated using the same synthetic test dataset.
 
