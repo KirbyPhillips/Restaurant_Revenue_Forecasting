@@ -15,6 +15,7 @@ An end-to-end machine learning prototype that forecasts daily restaurant revenue
 | 0.69 | R² score |
 | 80/20 | Chronological training and test split |
 
+---
 ### Business problem
 
 Restaurant owners need to anticipate daily revenue when planning staffing, purchasing and opening hours.
@@ -23,6 +24,7 @@ Revenue can fluctuate with weekday patterns, seasonality, weather, public holida
 
 The objective was to develop a machine learning prototype that uses historical revenue and planned business conditions to estimate daily restaurant revenue.
 
+---
 ### The Forecasting Pipeline
 
 I developed an end-to-end forecasting pipeline using Python and scikit-learn, with an interactive Streamlit application for generating revenue predictions.
@@ -42,6 +44,7 @@ The application allows users to select a forecast date, adjust business conditio
 
 **Tools:** VS Code, Git, GitHub and Streamlit Community Cloud.
 
+---
 ## The hard parts
 
 ### Historical features without data leakage
@@ -60,6 +63,7 @@ Baseline, Linear Regression and Random Forest were evaluated against the same te
 
 The application uses previous revenue observations to generate one-day-ahead forecasts. This makes historical data an essential part of the forecasting process.
 
+---
 ## Results
 
 All three approaches were evaluated using the same synthetic test dataset.
@@ -81,16 +85,19 @@ The selected model achieved:
 
 The forecasting application provides estimated daily revenue to support staffing, purchasing and operational planning.
 
+---
 ## A note on limitations
 
 The dataset is synthetically generated and does not contain actual restaurant sales records. Evaluation results therefore demonstrate performance on the synthetic test data, not validated real-world forecasting accuracy.
 
 The prototype currently supports one-day-ahead forecasting and does not integrate with live Point of Sale systems.
 
+---
 ## The full case study
 
 The detailed technical walkthrough is maintained separately, covering the complete development process, exploratory analysis, feature engineering, model evaluation and implementation.
 
+---
 ## About me
 
 I'm a freelance Machine Learning Data Scientist specialising in predictive modelling and customer analytics.
